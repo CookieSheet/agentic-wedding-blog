@@ -1,0 +1,21 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+httpx==0.27.2
+python-dotenv==1.0.1
+
+# LangGraph / LangChain core
+langchain==0.2.16
+langchain-community==0.2.10
+langgraph==0.2.18
+
+# Data / DB
+psycopg[binary]==3.2.3
+SQLAlchemy==2.0.35
+
+# Vector (pgvector)
+pgvector==0.3.5
+
+# Utils
+tenacity==8.5.0
+loguru==0.7.2
